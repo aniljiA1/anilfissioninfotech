@@ -1,12 +1,77 @@
-# React + Vite
+# 🚀 Leo9 Studio - Hero Section + Navbar Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a **frontend assignment** where I recreated the **Navbar** and **Hero Section** of [leo9studio.com](https://leo9studio.com/) with my own creative touch.  
+It is built with **React + Vite + Tailwind CSS + Framer Motion** and deployed on Vercel.  
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📌 Features
+- Responsive **Navbar** with scroll effect (transparent → solid background).  
+- **Hero section** with animations and call-to-action buttons.  
+- **Framer Motion animations** for smooth fade/slide effects.  
+- **Mobile-friendly navigation** (hamburger menu).  
+- Clean and modular **folder structure**.  
+- Bonus: Added extra sections (Services + Work Showcase).  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+- [React](https://react.dev/) (via Vite)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [Framer Motion](https://www.framer.com/motion/)
+- [Lucide React](https://lucide.dev/) (for icons)
+- Deployment: [Vercel](https://vercel.com/)  
+
+---
+
+## 📂 Folder Structure
+
+fission_infotech/
+├── public/ # Static assets
+│ └── logo.png
+│
+├── src/
+│ ├── assets/ # Images, icons, SVGs
+│ ├── components/ # Reusable UI components (Navbar, Hero, etc.)
+│ ├── sections/ # Page sections (Services, Work, Footer)
+│ ├── App.jsx # Root component
+│ ├── main.jsx # React entry
+│ └── index.css # Tailwind styles
+│
+├── tailwind.config.js
+├── postcss.config.js
+├── package.json
+└── vite.config.js
+
+
+---
+
+## ⚡ Installation & Setup
+
+Clone the repo and install dependencies:
+
+```bash
+
+npm install
+
+Run locally:
+npm run dev
+
+
+App runs at → http://localhost:5173
+
+Build for production:
+npm run build
+
+🌍 Live Demo
+
+🔗 https://anilfissioninfotech.vercel.app
+
+
+
+
+
+
+
+
+
